@@ -1,0 +1,2 @@
+chcp 65001 -- for UTF-16 Support
+color usage -- "https://www.tutorialspoint.com/how-to-print-colored-text-in-java-console#:~:text=Utilizing%20the%20ANSI%20Escape%20Codes%20for%20Text%20Color.&text=One%20must%20add%20the%20relevant,displayed%20in%20the%20standard%20color."
